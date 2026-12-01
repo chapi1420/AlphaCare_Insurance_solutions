@@ -4,3 +4,8 @@ scripts/__pycache__/
 data/
 storage/
 /Data
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
